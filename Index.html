@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Knowledge Check</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg/sm navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav"
+    aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+</button>
+<div id="nav" class="collapse nav-collapse">
+<ul class="navbar-nav ms-auto gap-2">
+      <li class="nav-item"><a class="nav-link" href="Index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <div class="container-lg">
+   <form>
+  <div class="mb-3">
+
+    <!-- Form Section -->
+  <h2>Registration Form</h2>
+  <div class="row g-3">
+   <div class="col-md-6">
+    <input type="text" class="form-control" placeholder="First Name" required>
+ </div>
+<div class="col-md-6">
+<input type="text" class="form-control" placeholder="Last Name" required>
+</div>
+</div>
+<form class="needs validation" novalidate>
+
+  <!-- Email -->
+  <div class="mb-3">
+    <label for="inputEmail" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp" required>
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+    <div class="invalid feedback">
+      Please enter valid email.
+    </div>
+  </div>
+
+  <!-- Password -->
+  <div class="mb-3">
+    <label for="inputPassword" class="form-label">Password</label>
+    <input type="password" class="form-control" id="inputPassword" required>
+  </div>
+  <div class="mb-3">
+    <label for="inputConfirmPassword" class="form-label">Confirm Password</label>
+    <input type="password" class="form-control" id="inputConfirmPassword" required>
+    <div class="invalid feedback">
+      Password is required.
+    </div>
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="termsCheckbox" required>
+    <label class="form-check-label" for="termsCheckbox">I agree to the terms and conditions</label>
+  </div>
+  </form>
+  <button type="submit" class="btn btn-success">Register</button>
+</form>
+
+<div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">#</th>
+         <th scope="col">Name</th>
+          <th scope="col">Email</th>
+           <th scope="col">Message</th>
+           </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">1</th>
+        <td>Amy Johnson</td>
+        <td>Amy@sample.com</td>
+        <td>Interested in table design</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td>Randy Candy</td>
+        <td>Rancandy@sample.com</td>
+        <td>Inquiring about randy's candies</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td>Charles Lee</td>
+        <td>CLeeBemey@sample.com</td>
+        <td>Quote for Dee's Bee's</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="container-fluid my-4">
+  <img src="https://mdbootstrap.com/img/Photos/Slides/img%20(84).jpg" class="img-fluid rounded">
+  </div>
+  <img src="https://com.bimago.media/media/catalog/image/view/product/148629/role/image/size/1500x2240/type/base/10f1c4d73e2912584344761967625a0c.webp" class="img-fluid rounded">
+</div>
+<!-- Primary Button Visible on all screens sizes -->
+<button class="btn btn-primary d-lg-block">Primary Button</button>
+<button class="btn btn-secondary d-none d-md-block">Secondary Button</button>
+
+</section> 
+</div>
+</body>
+</html>
